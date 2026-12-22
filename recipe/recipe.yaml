@@ -18,7 +18,7 @@ source:
     - 0002-Use-the-modern-CMake-FindPython-module-for-the-extension.patch
 
 build:
-  number: 0
+  number: 1
   skip: win or osx
 
 requirements:
